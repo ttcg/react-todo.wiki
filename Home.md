@@ -2,7 +2,7 @@
 
 Multiple versions of Todo app to learn React step by step.
 
-Sample app - http://ttcg-react-todo.netlify.com/
+Demo app - http://ttcg-react-todo.netlify.com/
 
 
 ## -basic
